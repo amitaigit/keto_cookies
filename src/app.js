@@ -22,7 +22,7 @@ app.use('/uploads', express.static(UPLOADS_DIR));
 
 // Simple health check route to verify the server is running
 app.get('/api/health', (_req, res) => {
-  res.json({ status: 'ok', message: 'Keto Cookies API is running' });
+  res.json({ status: 'ok', message: 'Keto-Cookies API is running' });
 });
 
 // API routes
